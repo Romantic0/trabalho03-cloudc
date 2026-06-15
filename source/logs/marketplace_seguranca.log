@@ -1,0 +1,22 @@
+========= [2026-06-04 15:52:49] Auditoria de Segurança =========
+[OK] Grupo 'lojistas_adm' criado.
+[OK] Usuário 'gerente_market' (Gerente do Marketplace) criado.
+[OK] Dono alterado para 'gerente_market' e Grupo para 'lojistas_adm'.
+[OK] Permissões 770 aplicadas com sucesso em todo o Marketplace.
+
+-> Validação do estado atual de permissões em /app/marketplace:
+drwxrwx--- 1 gerente_market lojistas_adm 4096 Jun  4 15:46 /app/marketplace
+========= [2026-06-15 00:31:17] Auditoria de Segurança =========
+[OK] Grupo 'lojistas_adm' criado.
+[OK] Usuário 'gerente_market' (Gerente do Marketplace) criado.
+[OK] Dono alterado para 'gerente_market' e Grupo para 'lojistas_adm'.
+[OK] Permissões 770 aplicadas com sucesso em todo o Marketplace.
+
+-> Validação do estado atual de permissões em /app/marketplace:
+drwxrwx--- 1 gerente_market lojistas_adm 4096 Jun 15 00:30 /app/marketplace
+========= [2026-06-15 00:42:24] Auditoria de Segurança =========
+[OK] Dono alterado para 'gerente_market' e Grupo para 'lojistas_adm'.
+[OK] Permissões 770 aplicadas com sucesso em todo o Marketplace.
+
+-> Validação do estado atual de permissões em /app/marketplace:
+drwxrwx--- 1 gerente_market lojistas_adm 4096 Jun 15 00:41 /app/marketplace

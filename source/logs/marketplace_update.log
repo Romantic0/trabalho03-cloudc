@@ -1,0 +1,194 @@
+========= [2026-06-04 15:42:12] Iniciando Manutenção do Marketplace =========
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Get:1 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:2 http://archive.ubuntu.com/ubuntu resolute InRelease [136 kB]
+Get:3 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [236 kB]
+Get:4 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [114 kB]
+Get:5 http://security.ubuntu.com/ubuntu resolute-security/restricted amd64 Packages [250 kB]
+Get:6 http://archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:7 http://archive.ubuntu.com/ubuntu resolute-backports InRelease [136 kB]
+Get:8 http://archive.ubuntu.com/ubuntu resolute/universe amd64 Packages [20.1 MB]
+Get:9 http://archive.ubuntu.com/ubuntu resolute/restricted amd64 Packages [189 kB]
+Get:10 http://archive.ubuntu.com/ubuntu resolute/main amd64 Packages [1874 kB]
+Get:11 http://archive.ubuntu.com/ubuntu resolute/multiverse amd64 Packages [352 kB]
+Get:12 http://archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64 Packages [3584 B]
+Get:13 http://archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [250 kB]
+Get:14 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [244 kB]
+Get:15 http://archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [120 kB]
+Fetched 24.3 MB in 4s (5613 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+3 packages can be upgraded. Run 'apt list --upgradable' to see them.
+[OK] Lista de pacotes atualizada com sucesso.
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Calculating upgrade...
+Upgrading:
+  base-files  libgcrypt20  sed
+
+Summary:
+  Upgrading: 3, Installing: 0, Removing: 0, Not Upgrading: 0
+  Download size: 941 kB
+  Freed space: 3072 B
+
+Get:1 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 base-files amd64 14ubuntu6.1 [75.0 kB]
+Get:2 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 sed amd64 4.9-2ubuntu1 [195 kB]
+Get:3 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libgcrypt20 amd64 1.12.0-2ubuntu0.1 [670 kB]
+Fetched 941 kB in 0s (9106 kB/s)
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 14849 files and directories currently installed.)
+Preparing to unpack .../base-files_14ubuntu6.1_amd64.deb ...
+Unpacking base-files (14ubuntu6.1) over (14ubuntu6) ...
+Setting up base-files (14ubuntu6.1) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 14849 files and directories currently installed.)
+Preparing to unpack .../sed_4.9-2ubuntu1_amd64.deb ...
+Unpacking sed (4.9-2ubuntu1) over (4.9-2build3) ...
+Setting up sed (4.9-2ubuntu1) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 14849 files and directories currently installed.)
+Preparing to unpack .../libgcrypt20_1.12.0-2ubuntu0.1_amd64.deb ...
+Unpacking libgcrypt20:amd64 (1.12.0-2ubuntu0.1) over (1.12.0-2) ...
+Setting up libgcrypt20:amd64 (1.12.0-2ubuntu0.1) ...
+Processing triggers for libc-bin (2.43-2ubuntu2) ...
+[SUCESSO] O sistema do Marketplace foi atualizado completamente!
+========= [2026-06-04 15:55:39] Iniciando Manutenção do Marketplace =========
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Hit:1 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:2 http://archive.ubuntu.com/ubuntu resolute InRelease
+Hit:3 http://archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:4 http://archive.ubuntu.com/ubuntu resolute-backports InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+All packages are up to date.
+[OK] Lista de pacotes atualizada com sucesso.
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Calculating upgrade...
+Summary:
+  Upgrading: 0, Installing: 0, Removing: 0, Not Upgrading: 0
+[SUCESSO] O sistema do Marketplace foi atualizado completamente!
+========= [2026-06-15 00:28:23] Iniciando Manutenção do Marketplace =========
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Get:1 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:2 http://archive.ubuntu.com/ubuntu resolute InRelease [136 kB]
+Get:3 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [248 kB]
+Get:4 http://security.ubuntu.com/ubuntu resolute-security/restricted amd64 Packages [250 kB]
+Get:5 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [134 kB]
+Get:6 http://archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:7 http://archive.ubuntu.com/ubuntu resolute-backports InRelease [136 kB]
+Get:8 http://archive.ubuntu.com/ubuntu resolute/multiverse amd64 Packages [352 kB]
+Get:9 http://archive.ubuntu.com/ubuntu resolute/universe amd64 Packages [20.1 MB]
+Get:10 http://archive.ubuntu.com/ubuntu resolute/main amd64 Packages [1874 kB]
+Get:11 http://archive.ubuntu.com/ubuntu resolute/restricted amd64 Packages [189 kB]
+Get:12 http://archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [147 kB]
+Get:13 http://archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64 Packages [3584 B]
+Get:14 http://archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [250 kB]
+Get:15 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [262 kB]
+Fetched 24.4 MB in 4s (6125 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+10 packages can be upgraded. Run 'apt list --upgradable' to see them.
+[OK] Lista de pacotes atualizada com sucesso.
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Calculating upgrade...
+Upgrading:
+  base-files   libssl3t64  openssl-provider-legacy  vim         vim-runtime
+  libgcrypt20  openssl     sed                      vim-common  xxd
+
+Summary:
+  Upgrading: 10, Installing: 0, Removing: 0, Not Upgrading: 0
+  Download size: 14.7 MB
+  Space needed: 5120 B / 1024 GB available
+
+Get:1 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 base-files amd64 14ubuntu6.1 [75.0 kB]
+Get:2 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 sed amd64 4.9-2ubuntu1 [195 kB]
+Get:3 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 openssl-provider-legacy amd64 3.5.5-1ubuntu3.2 [39.7 kB]
+Get:4 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libssl3t64 amd64 3.5.5-1ubuntu3.2 [2361 kB]
+Get:5 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libgcrypt20 amd64 1.12.0-2ubuntu0.1 [670 kB]
+Get:6 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 openssl amd64 3.5.5-1ubuntu3.2 [1243 kB]
+Get:7 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 vim amd64 2:9.1.2141-1ubuntu4.3 [2067 kB]
+Get:8 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 vim-common all 2:9.1.2141-1ubuntu4.3 [494 kB]
+Get:9 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 vim-runtime all 2:9.1.2141-1ubuntu4.3 [7513 kB]
+Get:10 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 xxd amd64 2:9.1.2141-1ubuntu4.3 [68.1 kB]
+Fetched 14.7 MB in 1s (14.4 MB/s)
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 14849 files and directories currently installed.)
+Preparing to unpack .../base-files_14ubuntu6.1_amd64.deb ...
+Unpacking base-files (14ubuntu6.1) over (14ubuntu6) ...
+Setting up base-files (14ubuntu6.1) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 14849 files and directories currently installed.)
+Preparing to unpack .../sed_4.9-2ubuntu1_amd64.deb ...
+Unpacking sed (4.9-2ubuntu1) over (4.9-2build3) ...
+Setting up sed (4.9-2ubuntu1) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 14849 files and directories currently installed.)
+Preparing to unpack .../openssl-provider-legacy_3.5.5-1ubuntu3.2_amd64.deb ...
+Unpacking openssl-provider-legacy (3.5.5-1ubuntu3.2) over (3.5.5-1ubuntu3) ...
+Setting up openssl-provider-legacy (3.5.5-1ubuntu3.2) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 14849 files and directories currently installed.)
+Preparing to unpack .../libssl3t64_3.5.5-1ubuntu3.2_amd64.deb ...
+Unpacking libssl3t64:amd64 (3.5.5-1ubuntu3.2) over (3.5.5-1ubuntu3) ...
+Setting up libssl3t64:amd64 (3.5.5-1ubuntu3.2) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 14849 files and directories currently installed.)
+Preparing to unpack .../libgcrypt20_1.12.0-2ubuntu0.1_amd64.deb ...
+Unpacking libgcrypt20:amd64 (1.12.0-2ubuntu0.1) over (1.12.0-2) ...
+Setting up libgcrypt20:amd64 (1.12.0-2ubuntu0.1) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 14849 files and directories currently installed.)
+Preparing to unpack .../openssl_3.5.5-1ubuntu3.2_amd64.deb ...
+Unpacking openssl (3.5.5-1ubuntu3.2) over (3.5.5-1ubuntu3) ...
+Preparing to unpack .../vim_2%3a9.1.2141-1ubuntu4.3_amd64.deb ...
+Unpacking vim (2:9.1.2141-1ubuntu4.3) over (2:9.1.2141-1ubuntu4.2) ...
+Preparing to unpack .../vim-common_2%3a9.1.2141-1ubuntu4.3_all.deb ...
+Unpacking vim-common (2:9.1.2141-1ubuntu4.3) over (2:9.1.2141-1ubuntu4.2) ...
+Preparing to unpack .../vim-runtime_2%3a9.1.2141-1ubuntu4.3_all.deb ...
+Unpacking vim-runtime (2:9.1.2141-1ubuntu4.3) over (2:9.1.2141-1ubuntu4.2) ...
+Preparing to unpack .../xxd_2%3a9.1.2141-1ubuntu4.3_amd64.deb ...
+Unpacking xxd (2:9.1.2141-1ubuntu4.3) over (2:9.1.2141-1ubuntu4.2) ...
+Setting up xxd (2:9.1.2141-1ubuntu4.3) ...
+Setting up vim-common (2:9.1.2141-1ubuntu4.3) ...
+Setting up vim-runtime (2:9.1.2141-1ubuntu4.3) ...
+Setting up openssl (3.5.5-1ubuntu3.2) ...
+Setting up vim (2:9.1.2141-1ubuntu4.3) ...
+Processing triggers for libc-bin (2.43-2ubuntu2) ...
+[SUCESSO] O sistema do Marketplace foi atualizado completamente!
+========= [2026-06-15 00:40:30] Iniciando Manutenção do Marketplace =========
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Hit:1 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Hit:2 http://archive.ubuntu.com/ubuntu resolute InRelease
+Hit:3 http://archive.ubuntu.com/ubuntu resolute-updates InRelease
+Hit:4 http://archive.ubuntu.com/ubuntu resolute-backports InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+All packages are up to date.
+[OK] Lista de pacotes atualizada com sucesso.
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Calculating upgrade...
+Summary:
+  Upgrading: 0, Installing: 0, Removing: 0, Not Upgrading: 0
+[SUCESSO] O sistema do Marketplace foi atualizado completamente!

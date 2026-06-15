@@ -1,0 +1,31 @@
+=================================================================
+           RELATÓRIO OPERACIONAL DE INFRAESTRUTURA CLOUD
+=================================================================
+ Data/Hora de Emissão : 2026-06-15 00:42:38
+ Aluno Responsável    : Guilherme Afonso Casa
+ Tema Sorteado (25)   : Infraestrutura para um Pequeno Marketplace
+=================================================================
+
+1. AUDITORIA DE LOGS DO AMBIENTE:
+   - Volume de eventos registrados no deploy: 24 linhas.
+   - Total de marcos de [SUCESSO] validados nos scripts: /app/source/logs/marketplace_apache.log:0
+/app/source/logs/marketplace_backup.log:3
+/app/source/logs/marketplace_deploy.log:3
+/app/source/logs/marketplace_estrutura.log:0
+/app/source/logs/marketplace_monitoramento.log:0
+/app/source/logs/marketplace_processos.log:3
+/app/source/logs/marketplace_seguranca.log:0
+/app/source/logs/marketplace_update.log:4
+
+2. ESTADO DOS SERVIÇOS DO WEB SERVER (APACHE):
+   - Status do Apache: ATIVO / EM EXECUÇÃO
+   - Versão do Servidor: Server version: Apache/2.4.66 (Ubuntu)
+
+3. SEGURANÇA E ESTRUTURA DE DIRETÓRIOS:
+   - Pasta Base: /app/marketplace
+   - Dono/Grupo Atual: gerente_market:lojistas_adm
+   - Permissões Aplicadas: 770 (drwxrwx---)
+
+=================================================================
+             FIM DO RELATÓRIO - AMBIENTE HOMOLOGADO
+=================================================================

@@ -1,0 +1,24 @@
+========= [2026-06-04 15:49:06] Iniciando Deploy do Marketplace =========
+[SUCESSO] Deploy validado. O index.html está online.
+
+-> Lista de arquivos publicados em /var/www/html:
+total 12K
+drwxr-xr-x 2 root root 4.0K Jun  4 15:49 assets
+-rwxr-xr-x 1 root root 1.9K Jun  4 15:49 index.html
+-rwxr-xr-x 1 root root 1.3K Jun  4 15:49 sobre.html
+========= [2026-06-15 00:30:58] Iniciando Deploy do Marketplace =========
+[SUCESSO] Deploy validado. O index.html está online.
+
+-> Lista de arquivos publicados em /var/www/html:
+total 12K
+drwxr-xr-x 2 root root 4.0K Jun 15 00:30 assets
+-rwxr-xr-x 1 root root 1.9K Jun 15 00:30 index.html
+-rwxr-xr-x 1 root root 1.3K Jun 15 00:30 sobre.html
+========= [2026-06-15 00:41:31] Iniciando Deploy do Marketplace =========
+[SUCESSO] Deploy validado. O index.html está online.
+
+-> Lista de arquivos publicados em /var/www/html:
+total 12K
+drwxr-xr-x 2 root root 4.0K Jun 15 00:41 assets
+-rwxr-xr-x 1 root root 1.9K Jun 15 00:41 index.html
+-rwxr-xr-x 1 root root 1.3K Jun 15 00:41 sobre.html

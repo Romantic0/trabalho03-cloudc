@@ -1,0 +1,36 @@
+========= [2026-06-04 15:50:25] Auditoria de Processos =========
+  PID  PPID CMD                         %CPU %MEM
+    1     0 /bin/bash                    0.0  0.0
+    8     0 bash                         0.0  0.0
+ 2037     1 /usr/sbin/apache2 -k start   0.0  0.0
+ 2039  2037 /usr/sbin/apache2 -k start   0.0  0.0
+ 2040  2037 /usr/sbin/apache2 -k start   0.0  0.0
+root      2037  0.0  0.0   9328  5384 ?        Ss   15:44   0:00 /usr/sbin/apache2 -k start
+www-data  2039  0.0  0.0 2000564 6092 ?        Sl   15:44   0:00 /usr/sbin/apache2 -k start
+www-data  2040  0.0  0.0 2000492 5068 ?        Sl   15:44   0:00 /usr/sbin/apache2 -k start
+   [INFO] Processo de teste criado com PID: 2141
+[SUCESSO] Processo 2141 finalizado e liberado da memória.
+========= [2026-06-15 00:31:01] Auditoria de Processos =========
+  PID  PPID CMD                         %CPU %MEM
+    1     0 /bin/bash                    0.0  0.0
+    8     0 bash                         0.0  0.0
+   16     8 /bin/bash /app/scripts/menu  0.0  0.0
+ 2133     1 /usr/sbin/apache2 -k start   0.0  0.0
+ 2135  2133 /usr/sbin/apache2 -k start   0.0  0.0
+root      2133  0.0  0.0   9328  5360 ?        Ss   00:30   0:00 /usr/sbin/apache2 -k start
+www-data  2135  0.0  0.0 2000484 5044 ?        Sl   00:30   0:00 /usr/sbin/apache2 -k start
+www-data  2136  0.0  0.0 2000484 5044 ?        Sl   00:30   0:00 /usr/sbin/apache2 -k start
+   [INFO] Processo de teste criado com PID: 2238
+[SUCESSO] Processo 2238 finalizado e liberado da memória.
+========= [2026-06-15 00:41:44] Auditoria de Processos =========
+  PID  PPID CMD                         %CPU %MEM
+ 2133     1 /usr/sbin/apache2 -k start   0.0  0.0
+    1     0 /bin/bash                    0.0  0.0
+ 2362     0 bash                         0.0  0.0
+ 2135  2133 /usr/sbin/apache2 -k start   0.0  0.0
+ 2136  2133 /usr/sbin/apache2 -k start   0.0  0.0
+root      2133  0.0  0.0   9328  5360 ?        Ss   00:30   0:00 /usr/sbin/apache2 -k start
+www-data  2135  0.0  0.0 2000492 5048 ?        Sl   00:30   0:00 /usr/sbin/apache2 -k start
+www-data  2136  0.0  0.0 2000564 6032 ?        Sl   00:30   0:00 /usr/sbin/apache2 -k start
+   [INFO] Processo de teste criado com PID: 2475
+[SUCESSO] Processo 2475 finalizado e liberado da memória.
