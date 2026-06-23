@@ -1,4 +1,4 @@
-FROM ubuntu:latest
+FROM ubuntu:22.04
 
 # Define que o terminal não será interativo durante a instalação de pacotes
 ENV DEBIAN_FRONTEND=noninteractive
